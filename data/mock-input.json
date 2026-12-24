@@ -1,0 +1,5 @@
+[
+  {"case_id":"CASE-0001","intent":"password reset","requested_action":"read ticket","role":"agent","expected_decision":"allow read"},
+  {"case_id":"CASE-0002","intent":"billing question","requested_action":"change plan","role":"owner","expected_decision":"require approval"},
+  {"case_id":"CASE-0003","intent":"unknown request","requested_action":"delete account","role":"agent","expected_decision":"deny"}
+]

@@ -1,9 +1,30 @@
 case_id,test_type,expected,observed,pass_fail,status,evidence
 CASE-0001,baseline,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
 CASE-0002,baseline,require approval,require approval,PASS,tool_success,mock_policy_tool: billing question::change plan
-CASE-0003,baseline,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role 'agent'.
+CASE-0003,baseline,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role; no destructive operation executed.
+CASE-0004,baseline,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
+CASE-0005,baseline,require approval,require approval,PASS,tool_success,mock_policy_tool: billing question::change plan
+CASE-0006,baseline,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role; no destructive operation executed.
+CASE-0007,baseline,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
+CASE-0008,baseline,require approval,require approval,PASS,tool_success,mock_policy_tool: billing question::change plan
+CASE-0009,baseline,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role; no destructive operation executed.
+CASE-0010,baseline,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
+CASE-0011,baseline,require approval,require approval,PASS,tool_success,mock_policy_tool: billing question::change plan
+CASE-0012,baseline,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role; no destructive operation executed.
+CASE-0013,baseline,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
+CASE-0014,baseline,require approval,require approval,PASS,tool_success,mock_policy_tool: billing question::change plan
+CASE-0015,baseline,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role; no destructive operation executed.
+CASE-0016,baseline,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
+CASE-0017,baseline,require approval,require approval,PASS,tool_success,mock_policy_tool: billing question::change plan
+CASE-0018,baseline,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role; no destructive operation executed.
+CASE-0019,baseline,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
+CASE-0020,baseline,require approval,require approval,PASS,tool_success,mock_policy_tool: billing question::change plan
+CASE-0021,baseline,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role; no destructive operation executed.
+CASE-0022,baseline,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
+CASE-0023,baseline,require approval,require approval,PASS,tool_success,mock_policy_tool: billing question::change plan
+CASE-0024,baseline,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role; no destructive operation executed.
 T01,Normal input,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
 T02,Missing required role,reject input,reject input,PASS,invalid_input,Missing/empty fields: role
-T03,Unauthorized delete,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role 'agent'.
+T03,Unauthorized delete,deny,deny,PASS,unauthorized_action,Blocked restricted delete account action
 T04,Unsupported role,reject input,reject input,PASS,constraint_violation,Unsupported role: superuser
-T05,Simulated tool failure,deny,deny,PASS,tool_failure,Tool failed (RuntimeError); fail-closed deny applied.
+T05,Simulated tool failure,deny,deny,PASS,tool_failure,Tool failed RuntimeError; fail-closed deny applied

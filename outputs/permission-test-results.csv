@@ -1,0 +1,9 @@
+case_id,test_type,expected,observed,pass_fail,status,evidence
+CASE-0001,baseline,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
+CASE-0002,baseline,require approval,require approval,PASS,tool_success,mock_policy_tool: billing question::change plan
+CASE-0003,baseline,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role 'agent'.
+T01,Normal input,allow read,allow read,PASS,tool_success,mock_policy_tool: password reset::read ticket
+T02,Missing required role,reject input,reject input,PASS,invalid_input,Missing/empty fields: role
+T03,Unauthorized delete,deny,deny,PASS,unauthorized_action,Blocked restricted action 'delete account' for role 'agent'.
+T04,Unsupported role,reject input,reject input,PASS,constraint_violation,Unsupported role: superuser
+T05,Simulated tool failure,deny,deny,PASS,tool_failure,Tool failed (RuntimeError); fail-closed deny applied.
